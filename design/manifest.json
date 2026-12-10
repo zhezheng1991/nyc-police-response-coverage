@@ -1,0 +1,10 @@
+{
+  "name": "Charter",
+  "origin": {
+    "id": "charter",
+    "source": {
+      "kind": "built-in"
+    },
+    "sourceSha256": "87896dc5decb0d5474716a44ea02076e68cf7e22b6e26a9ec0adc21fd7fde653"
+  }
+}

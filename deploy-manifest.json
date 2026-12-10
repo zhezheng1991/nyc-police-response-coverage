@@ -1,18 +1,30 @@
 {
   "kind": "arcgis-nova-deployable-app",
-  "version": "0.1",
-  "generatedAt": "2026-11-09T12:26:47.788Z",
+  "version": "0.2",
+  "tier": "ai-generated-custom-app",
+  "generatedAt": "2026-12-10T09:33:17.268Z",
   "title": "NYC Police Response Coverage",
   "authMode": "oauth",
   "entry": "index.html",
-  "sourceAppPath": "outputs/apps/2026-11-09T12-26-47-7c412ac2-6186-4512-917c-05922e55dfe6/index.html",
+  "sourceAppPath": "outputs/apps/2026-12-10T09-33-17-9845cadf-9295-494a-9cd8-0e657a1658f6/index.html",
   "files": {
     "app": "app.json",
     "map": "map.json",
-    "runtime": "app.js",
-    "auth": "standalone-auth.js"
+    "runtime": "runtime/runtime.js",
+    "auth": "runtime/auth.js"
   },
-  "portalUrl": "https://www.arcgis.com",
-  "appId": "TzNviD2xxrRMamkV",
+  "sourceWorkspace": true,
+  "runtime": {
+    "build": "bb2b5c234172db1a0ef5860d936e2f27fbe51ab2074145bea27b8f23bdf5d2e9",
+    "sdkVersion": "5.2.4"
+  },
+  "sourceDigest": "c353c4d7ce457929322533cb7fc292c92c51751871a3bc7dddfa9f73413ddb7d",
+  "baselineCheck": {
+    "version": "1",
+    "status": "passed",
+    "warningCodes": []
+  },
+  "portalUrl": "https://esridevbeijing.maps.arcgis.com",
+  "appId": "cW1fgB2N4SiZAUbA",
   "deploymentUrl": "https://zhezheng1991.github.io/nyc-police-response-coverage/"
 }

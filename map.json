@@ -1,139 +1,144 @@
 {
   "operationalLayers": [
     {
-      "id": "1a1c047227d-layer-54",
-      "title": "NYC Emergency Services",
-      "layers": [
-        {
-          "id": "1a1c04725fa-layer-57",
-          "title": "Police Stations (NYPD)",
-          "url": "https://services1.arcgis.com/8cuieNI8NbqQZQVJ/arcgis/rest/services/Emergency_Services/FeatureServer/1",
-          "itemId": "5076605145de4ef893e9b4ecf79847d2",
-          "layerType": "ArcGISFeatureLayer",
-          "layerDefinition": {
-            "fieldConfigurations": [
+      "id": "1a25f4d5c21-layer-2",
+      "title": "NYPD Police Stations",
+      "url": "https://services1.arcgis.com/8cuieNI8NbqQZQVJ/arcgis/rest/services/Emergency_Services/FeatureServer/1",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "POLICE_PREC",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSMS",
+              "color": [
+                29,
+                78,
+                216,
+                255
+              ],
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "size": 9,
+              "style": "esriSMSCircle",
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "width": 1.5,
+                "style": "esriSLSSolid"
+              }
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
               {
-                "name": "BORO",
-                "fieldFormat": {
-                  "type": "number",
-                  "maximumFractionDigits": 0,
-                  "useGrouping": "always"
-                }
+                "fieldName": "POLICE_PREC",
+                "isEditable": true,
+                "label": "Police precinct",
+                "visible": true
               },
               {
-                "name": "CD",
-                "fieldFormat": {
-                  "type": "number",
-                  "maximumFractionDigits": 0,
-                  "useGrouping": "always"
-                }
+                "fieldName": "BOROUGH",
+                "isEditable": true,
+                "label": "Borough",
+                "visible": true
               },
               {
-                "name": "FACILITY_TYPE",
-                "fieldFormat": {
-                  "type": "number",
-                  "maximumFractionDigits": 0,
-                  "useGrouping": "always"
-                }
+                "fieldName": "FACILITY_ADDRESS",
+                "isEditable": true,
+                "label": "Address",
+                "visible": true
               },
               {
-                "name": "GROUP_TYPE",
-                "fieldFormat": {
-                  "type": "number",
-                  "maximumFractionDigits": 0,
-                  "useGrouping": "always"
-                }
-              },
-              {
-                "name": "SUBGROUP_TYPE",
-                "fieldFormat": {
-                  "type": "number",
-                  "maximumFractionDigits": 0,
-                  "useGrouping": "always"
-                }
-              },
-              {
-                "name": "COUNCIL",
-                "fieldFormat": {
-                  "type": "number",
-                  "maximumFractionDigits": 0,
-                  "useGrouping": "always"
-                }
-              },
-              {
-                "name": "POLICE_PREC",
-                "fieldFormat": {
-                  "type": "number",
-                  "maximumFractionDigits": 0,
-                  "useGrouping": "always"
-                }
-              },
-              {
-                "name": "SLOSH",
-                "fieldFormat": {
-                  "type": "number",
-                  "useGrouping": "always"
-                }
-              },
-              {
-                "name": "OEM_upd",
-                "fieldFormat": {
-                  "type": "number",
-                  "maximumFractionDigits": 0,
-                  "useGrouping": "always"
-                }
-              },
-              {
-                "name": "BIN",
-                "fieldFormat": {
-                  "type": "number",
-                  "useGrouping": "always"
-                }
-              },
-              {
-                "name": "BBL",
-                "fieldFormat": {
-                  "type": "number",
-                  "useGrouping": "always"
-                }
+                "fieldName": "ZIP",
+                "isEditable": true,
+                "label": "Zip code",
+                "visible": true
               }
             ]
           }
-        }
-      ],
-      "layerType": "GroupLayer"
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "POLICE_PREC",
+            "isEditable": true,
+            "label": "Police precinct",
+            "visible": true
+          },
+          {
+            "fieldName": "BOROUGH",
+            "isEditable": true,
+            "label": "Borough",
+            "visible": true
+          },
+          {
+            "fieldName": "FACILITY_ADDRESS",
+            "isEditable": true,
+            "label": "Address",
+            "visible": true
+          },
+          {
+            "fieldName": "ZIP",
+            "isEditable": true,
+            "label": "Zip code",
+            "visible": true
+          }
+        ],
+        "title": "{FACILITY_NAME}"
+      }
     }
   ],
   "baseMap": {
     "baseMapLayers": [
       {
-        "id": "gray-base-layer",
+        "id": "world-hillshade-layer",
+        "showLegend": false,
         "opacity": 1,
-        "title": "Light Gray Base",
+        "title": "World Hillshade",
+        "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
         "visibility": true,
-        "layerType": "VectorTileLayer",
-        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/291da5eab3a0412593b66d384379f89f/resources/styles/root.json"
+        "layerType": "ArcGISTiledMapServiceLayer"
       },
       {
-        "id": "gray-reference-layer",
+        "id": "topo-vector-base-layer",
         "opacity": 1,
-        "title": "Light Gray Reference",
+        "title": "World Topo",
         "visibility": true,
         "layerType": "VectorTileLayer",
-        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/1768e8369a214dfab4e2167d5c5f2454/resources/styles/root.json",
-        "isReference": true
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/7dc6cea0b1764a1f9af2e679f642f0f5/resources/styles/root.json"
       }
     ],
-    "title": "Light Gray Canvas"
+    "title": "Topographic"
   },
   "authoringApp": "ArcGIS API for JavaScript",
-  "authoringAppVersion": "5.1",
+  "authoringAppVersion": "5.2",
   "spatialReference": {
     "latestWkid": 3857,
     "wkid": 102100
   },
   "timeZone": "system",
-  "version": "2.37",
+  "version": "2.38",
   "initialState": {
     "viewpoint": {
       "targetGeometry": {
@@ -141,13 +146,11 @@
           "latestWkid": 3857,
           "wkid": 102100
         },
-        "xmin": -8280974.774222872,
-        "ymin": 4912934.977703918,
-        "xmax": -8189556.088393846,
-        "ymax": 5024991.661169931
-      },
-      "scale": 577790.5542885,
-      "rotation": 0
+        "xmin": -8266156.409628796,
+        "ymin": 4938359.5881698495,
+        "xmax": -8204374.452987921,
+        "ymax": 4999567.050704
+      }
     }
   }
 }
